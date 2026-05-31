@@ -186,6 +186,17 @@ mall-customer-segmentation/
 
 ---
 
+## 📸 Project Preview
+
+### Income vs Spending Score
+
+![Income vs Spending](screenshots/income_vs_spending.png)
+
+### Gender Distribution
+
+![Gender Distribution](screenshots/gender_chart.png)
+
+---
 ## 📈 Key Findings
 
 - No missing values were found in the dataset.
